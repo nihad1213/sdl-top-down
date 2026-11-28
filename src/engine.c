@@ -43,9 +43,6 @@ void engine_run(Engine *engine) {
 
         SDL_SetRenderDrawColor(engine->window->renderer, 20, 20, 25, 255);
         SDL_RenderClear(engine->window->renderer);
-
-        render_background(engine->window);
-
         SDL_RenderPresent(engine->window->renderer);
     }
 }
