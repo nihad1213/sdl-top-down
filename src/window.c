@@ -4,7 +4,7 @@
 #include <SDL3/SDL_log.h>
 #include <SDL3/SDL_surface.h>
 
-Window *create_window(const char *title, int width, int height, SDL_WindowFlags flags, const char *bg_path) {
+Window *create_window(const char *title, int width, int height, SDL_WindowFlags flags/*, const char *bg_path*/) {
     Window *window = calloc(1, sizeof(Window));
     if (!window) {
         SDL_LogError(SDL_LOG_CATEGORY_APPLICATION, "Failed to allocate Window struct");
