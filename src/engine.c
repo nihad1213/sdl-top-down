@@ -16,7 +16,7 @@ Engine *engine_init(const char *title, int width, int height, SDL_WindowFlags fl
         return NULL;
     }
 
-    engine->window = create_window(title, width, height, flags, NULL);
+    engine->window = create_window(title, width, height, flags);
     if (engine->window == NULL) {
         free(engine);
         SDL_Quit();
