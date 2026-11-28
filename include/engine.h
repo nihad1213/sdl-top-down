@@ -5,6 +5,7 @@
 
 typedef struct {
     Window *window;
+    const char* title;
     bool is_running;
 } Engine;
 
