@@ -20,8 +20,9 @@ Window *create_window(const char *title, int width, int height, SDL_WindowFlags 
         return NULL;
     }
 
+    SDL_SetRenderVSync(window->renderer, 1);
     SDL_SetRenderLogicalPresentation(window->renderer, LOGICAL_W, LOGICAL_H,
-                                     SDL_LOGICAL_PRESENTATION_LETTERBOX);
+                                     SDL_LOGICAL_PRESENTATION_INTEGER_SCALE);
     return window;
 }
 
